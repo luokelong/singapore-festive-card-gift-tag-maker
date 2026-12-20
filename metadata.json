@@ -1,0 +1,8 @@
+{
+  "name": "Singapore Festive Card & Gift Tag Maker",
+  "description": "Customize festivals, multi-up layouts, messages & print styles",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
